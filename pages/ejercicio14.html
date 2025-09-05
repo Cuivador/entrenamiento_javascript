@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ejercicio14</title>
+    <link rel="Stylesheet" href="../css/estilos.css" />
+  </head>
+
+  <body>
+    <div class="contenedor">
+      <h2>Ejercicio 14</h2>
+      <div class="campo">
+        <label for="ej14_nombre">Nombre del producto: </label>
+        <input type="text" id="ej14_nombre" placeholder="producto1" />
+      </div>
+      <div class="campo">
+        <label for="ej14_precio">Precio del producto: </label>
+        <input type="number" id="ej14_precio" placeholder="100" />
+      </div>
+      <div id="articulos"></div>
+      <div class="resultado"><p id="resultado14"></p></div>
+      <div class="cajaBoton">
+        <button id="Eprecio">Resultado Ejercicio</button>
+      </div>
+
+      <a class="volver" href="../index.html">Volver al Inicio</a>
+    </div>
+    <script>
+      let total = 0; // variable acumuladora de total compra
+      //trae del DOM del documento HTML la etiqueta que tenga id Eprecio y al hacerle click realiza los siguientes pasos
+      document.getElementById("Eprecio").addEventListener("click", function () {
+        let nombre = document.getElementById("ej14_nombre").value;
+        let precio = document.getElementById("ej14_precio").value;
+
+        let ivaPrecio = parseFloat(precio) + parseFloat(precio) * 0.19;
+        total = total + ivaPrecio;
+        //se obtiene el elemento padre (caja)
+        let articulos = document.getElementById("articulos");
+        //aqui se manipula el DOM para que cree una etiqueta p dinamica que contendra el nombre y el precio con iva del producto
+        let p = document.createElement("p");
+        p.textContent = `Producto: ${nombre} - Valor con iva: $${ivaPrecio}`;
+        //Agrega cada nueva etiqueta al la caja padre
+        articulos.appendChild(p);
+      });
+      //Mostrara cada vez que se agregue y envie un producto el total de la compra hasta el momento
+      document.getElementById("Eprecio").addEventListener("click", function () {
+        document.getElementById("resultado14").innerHTML = `El total de la compra es de $${total}`;
+      });
+    </script>
+  </body>
+</html>

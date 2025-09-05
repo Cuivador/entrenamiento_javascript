@@ -1,0 +1,88 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #f1f5f9;
+    font-family: Verdana, sans-serif;
+}
+
+.contenedor{
+    width: 50%;
+    border: 2px solid #34495e;
+    background-color: #f0f6ff;
+    margin: auto;
+    margin-top: 80px;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 20px #0006;
+}
+
+h1, h2{
+    color: #3a7bd5;
+    font-size: 36px;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+p{
+    color: #5d6d7e;
+    font-size: 18px;
+    text-align: justify;
+    margin-bottom: 15px;
+}
+
+li{
+    list-style-type: none;
+    margin-left: 40px;
+    padding-bottom: 15px;
+}
+a{
+    color: #0284c7;
+    text-decoration: none;
+    font-size: 22px;
+}
+
+a:hover{
+    color: #0369a1;
+}
+/*-------------------------- Estilos adicionales para los ejercicios------------------*/
+.campo{
+    margin-bottom: 20px;
+}
+
+.campo, .resultado, .cajaBoton, .volver{
+    display: flex;
+    justify-content: center;
+}
+
+label{
+    color: #0284c7;
+    font-size: 24px;
+}
+
+input{
+    width: 25%;
+    font-size: 16px;
+    color: #080101;
+    border-radius: 5px;
+    background-color: #f0f9ff;
+    padding: 6px;
+    margin-left: 10px;
+}
+
+button{
+    font-family: Verdana, sans-serif;
+    font-weight: 600;
+    font-size: 16px;
+    color: #01317a;
+    padding: 5px;
+    margin: 15px 0;
+    border: 1px solid;
+    border-radius: 4px;
+    background-color: #1ddce2;
+    box-shadow: 0 0 5px #0006;
+    
+}
